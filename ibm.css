@@ -6,10 +6,19 @@
   height: auto;
   border-color: blue;
   background-color: rgb(199, 173, 173);
-  margin: 5px;
+  margin: 2px;
   text-align: center;
 }
 .container {
   display: flex;
   flex-direction: column;
+  width: 150px;
+}
+.oneChild {
+  width: 100%;
+  height: auto;
+  border-color: blue;
+  background-color: rgb(199, 173, 173);
+  text-align: center;
+  margin: 2px;
 }
