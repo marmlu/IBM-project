@@ -1,3 +1,10 @@
+body {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  height: 100vh;
+  margin: 0;
+}
 .ibm {
   display: flex;
 }
@@ -15,7 +22,6 @@
   display: flex;
   flex-direction: column;
   width: 150px;
-  justify-content: center;
 }
 .oneChild {
   width: 100%;
