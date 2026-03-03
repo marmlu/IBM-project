@@ -5,27 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link href="ibm.css" rel="stylesheet" />
+    <script src="ibm.js"></script>
   </head>
   <body>
-    <div class="container">
-      <div class="ibm">
-        <button class="child">A1</button>
-        <button class="child">A2</button>
-        <button class="child">A3</button>
-      </div>
-      <div class="ibm">
-        <button class="child">B1</button>
-        <button class="child">B2</button>
-        <button class="child">B3</button>
-      </div>
-      <div class="ibm">
-        <button class="child">C1</button>
-        <button class="child">C2</button>
-        <button class="child">C3</button>
-      </div>
-      <div class="ibm">
-        <button class="oneChild">Select random set</button>
-      </div>
+    <div id="seating-chart">
+      <div class="seat available" onclick="bookSeat(0, 0)">A1</div>
+      <div class="seat available" onclick="bookSeat(0, 1)">A2</div>
+      <div class="seat available" onclick="bookSeat(0, 2)">A3</div>
+      <div class="seat available" onclick="bookSeat(1, 0)">B1</div>
+      <div class="seat available" onclick="bookSeat(1, 1)">B2</div>
+      <div class="seat available" onclick="bookSeat(1, 2)">B3</div>
+      <div class="seat available" onclick="bookSeat(2, 0)">C1</div>
+      <div class="seat available" onclick="bookSeat(2, 1)">C2</div>
+      <div class="seat available" onclick="bookSeat(2, 2)">C3</div>
+      <button class="select-button" onclick="bookSeat()">
+        Select random set
+      </button>
     </div>
   </body>
 </html>
